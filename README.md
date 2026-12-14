@@ -25,6 +25,9 @@ The workshop will feature two talks by experts in the field, as well as a presen
 
 Note: The schedule might still be subject to small changes.
 
+# Registration
+
+Attendance is free but registration is required: please register [here](https://conf.researchr.org/attending/icla-2027/registration) before 31 December 2026. 
 
 # Organizer
 
