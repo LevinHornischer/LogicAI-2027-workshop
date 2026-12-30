@@ -2,13 +2,22 @@ Welcome to the post-conference workshop on _Logic and AI_ following the [Indian 
 
 # When and Where
 
-The workshop takes place on _Saturday, 9 January 2027_ from 9am to 1pm at the Indian Institute of Science (IISc), _Bangalore_. (Details TBA.)
+The workshop takes place on _Saturday, 9 January 2027_ from 9am to 1pm at:
+
+> Department of Computer Science and Automation  
+> Indian Institute of Science  
+> 560012  
+> Bangalore  
+> India
+
+Details and map [here](https://conf.researchr.org/venue/icla-2027/icla-2027-venue).
+
 
 # Idea and Motivation
 
 Logic and AI have a long history, sometimes in close contact (during the classical phase of AI), sometimes drifting apart (since the deep learning revolution). Recent issues in AI—e.g., interpretability, trustworthiness, or theorem proving—call for a closer interaction of logic and AI. And much is indeed happening! The idea of the workshop is to bring together researchers who are interested in logic and AI to discuss the latest developments. 
 
-The workshop will feature two talks by experts in the field, as well as a presentation of the forthcoming edited book "Logic and AI Today" which surveys the current logic and AI interface. The workshop also has a dedicated slot at the end for discussion among the participants.
+The workshop will feature two talks by experts in the field, as well as a presentation of the just launched [edited book "Logic and AI Today"](https://resources.illc.uva.nl/logic-and-ai-today/) which surveys the current logic and AI interface. The workshop also has a dedicated slot at the end for discussion among the participants.
 
 
 # Program
@@ -28,6 +37,26 @@ Note: The schedule might still be subject to small changes.
 # Registration
 
 Attendance is free but registration is required: please register [here](https://conf.researchr.org/attending/icla-2027/registration) before 31 December 2026. 
+
+# Titles and Abstracts
+
+* Logic and AI Today: Interfaces After the Deep Learning Revolution  
+  [_Levin Hornischer_](https://levinhornischer.github.io/)
+
+  The talk will present what motivated us to edit the new book with the above title, and it will present an overview of the many great contributions. I will also include some virtual messages from the co-editors. The book is available at [`https://resources.illc.uva.nl/logic-and-ai-today/`](https://resources.illc.uva.nl/logic-and-ai-today/).
+
+* From What to How and Back: The Role of Logic in AI  
+  [_Supratik Chakraborty_](https://www.cse.iitb.ac.in/~supratik/)
+
+  The remarkable success of contemporary AI motivates us to re-consider the role of logic in building and understanding intelligent systems. While much of classical AI sought to derive intelligent behaviour from explicitly represented knowledge, modern machine learning has shown that it is possible to acquire useful behaviour without having an explicit description of that behaviour.
+
+  In this talk, we explore the role of logic in two complementary endeavours: constructing behaviour (the "how") from specifications (the "what"), and constructing intelligible representations (the "what") of existing behaviour (the "how"). Automated functional synthesis provides a setting for investigating the former, while the synthesis of interpretations or surrogates of learning models provides a setting for investigating the latter. We discuss how learning and logical reasoning can complement one another in addressing these challenges, while recognizing the computational and conceptual limitations of both.
+
+  We conclude by considering how synthesis, learning and explainability might synergistically contribute to an iterative process of constructing, understanding and refining intelligent behaviour, and identify some foundational questions that arise at this interface of logic and AI.
+  
+* TBA  
+  [_Tosca Lechner_](https://toscalechner.github.io/)
+
 
 # Organizer
 
