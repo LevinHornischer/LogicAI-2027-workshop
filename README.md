@@ -4,11 +4,11 @@ Welcome to the post-conference workshop on _Logic and AI_ following the [Indian 
 
 The workshop takes place on _Saturday, 9 January 2027_ from 9am to 1pm at:
 
-> Department of Computer Science and Automation  
-> Indian Institute of Science  
-> 560012  
-> Bangalore  
-> India
+  Department of Computer Science and Automation  
+  Indian Institute of Science  
+  560012  
+  Bangalore  
+  India
 
 Details and map [here](https://conf.researchr.org/venue/icla-2027/icla-2027-venue).
 
